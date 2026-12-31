@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://your-domain.vercel.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://your-domain.vercel.app/undertone/warm</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.vercel.app/undertone/cool</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.vercel.app/undertone/neutral</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.vercel.app/undertone/olive</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.vercel.app/color-palette/spring</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.vercel.app/color-palette/summer</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.vercel.app/color-palette/autumn</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.vercel.app/color-palette/winter</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.vercel.app/best-lipstick-for-warm-undertone</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/best-lipstick-for-cool-undertone</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/best-lipstick-for-neutral-undertone</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/best-lipstick-for-olive-undertone</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/best-colors-for-fair-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/best-colors-for-light-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/best-colors-for-wheatish-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/best-colors-for-dusky-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/best-colors-for-deep-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/best-lipstick-for-dusky-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/mens-outfit-colors-for-fair-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/mens-outfit-colors-for-light-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/mens-outfit-colors-for-wheatish-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/mens-outfit-colors-for-dusky-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/mens-outfit-colors-for-deep-skin</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/warm-vs-cool-undertone</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/olive-vs-warm-undertone</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/neutral-vs-olive-undertone</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/autumn-vs-winter-color-palette</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/gold-vs-silver-jewelry-test</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.vercel.app/about</loc><priority>0.5</priority></url>
+  <url><loc>https://your-domain.vercel.app/privacy-policy</loc><priority>0.5</priority></url>
+  <url><loc>https://your-domain.vercel.app/terms</loc><priority>0.5</priority></url>
+  <url><loc>https://your-domain.vercel.app/contact</loc><priority>0.5</priority></url>
+</urlset>
